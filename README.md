@@ -15,20 +15,20 @@
 
 ---
 
-### 👨‍💻 Обо мне
+### 👨‍💻 About Me
 
-Я студент магистратуры **НИУ ВШЭ** по направлению **«Системный гейм-дизайн»**. Окончил бакалавриат с красным дипломом, участвовал в разработке различных игровых проектов. Занял **3-е место** на геймджеме от Carx и Московского Политеха. Состоял в киберспортивной сборной Московского Политеха по Dota 2.
+I'm a master's student at **HSE University** majoring in **Systemic Game Design**. I graduated with a red diploma (highest honors) and have participated in the development of various game projects. I took **3rd place** in a game jam hosted by Carx and Moscow Polytechnic University. I was also a member of Moscow Polytechnic's esports team for Dota 2.
 
-Сейчас развиваюсь как **Unity-разработчик** и **гейм-дизайнер**: интересуюсь системным дизайном, прототипированием и разработкой игровых механик. Открыт к стажировкам, проектной работе и разовым заданиям (удалённо).
+Currently, I'm growing as a **Unity Developer** and **Game Designer**, with a focus on systemic design, prototyping, and game mechanics. I'm open to internships, project-based work, and one-off tasks (remote).
 
-- 🎓 Магистратура НИУ ВШЭ, «Системный гейм-дизайн» (2026–2028)
-- 🎮 Опыт разработки игровых проектов на Unity (C#)
-- 🏆 3-е место на геймджеме от Carx и Московского Политеха
-- 🕹️ Киберспортивная сборная Московского Политеха по Dota 2
+- 🎓 Master's at HSE University, Systemic Game Design (2026–2028)
+- 🎮 Experience developing game projects in Unity (C#)
+- 🏆 3rd place at the game jam by Carx and Moscow Polytechnic University
+- 🕹️ Member of Moscow Polytechnic's esports team (Dota 2)
 
 ---
 
-### 🛠️ Языки и инструменты
+### 🛠️ Languages and Tools
 
 <p align="left">
   <a href="https://unity.com/" target="_blank" rel="noreferrer">
@@ -65,7 +65,7 @@
 
 ---
 
-### 📊 Статистика GitHub
+### 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=VFil130&show_icons=true&locale=en&layout=compact" alt="VFil130" />
